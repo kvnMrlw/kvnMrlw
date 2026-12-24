@@ -1,7 +1,7 @@
 # Hi👋, I am Kevin Benitez,
 # a web development student in Brazil.
 
----------/---------------/----------------/--------------/---------------/---------
+![Linha](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3)
 # Here’s a little bit about me 👇
 
 ## programming languages ​​that I use :
